@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Khanan Balu Thekedar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background Gradient */
+body{
+    background: linear-gradient(135deg, blue, red, green, pink);
+    background-size: 400% 400%;
+    animation: bgMove 12s ease infinite;
+    color: white;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+/* Header */
+header{
+    background: rgba(0,0,0,0.6);
+    padding:20px;
+    text-align:center;
+    animation: slideDown 1.5s;
+}
+
+@keyframes slideDown{
+    from{transform:translateY(-100px); opacity:0;}
+    to{transform:translateY(0); opacity:1;}
+}
+
+header h1{
+    font-size:32px;
+    color: #ffd700;
+}
+
+header p{
+    font-size:16px;
+}
+
+/* Sections */
+section{
+    padding:40px 20px;
+    text-align:center;
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* Image */
+.image-box img{
+    width:90%;
+    max-width:500px;
+    border-radius:15px;
+    border:5px solid white;
+    animation: zoomIn 3s infinite alternate;
+}
+
+@keyframes zoomIn{
+    from{transform:scale(1);}
+    to{transform:scale(1.05);}
+}
+
+/* Cards */
+.features{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background: rgba(0,0,0,0.6);
+    padding:20px;
+    width:260px;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:scale(1.1);
+    background: rgba(255,255,255,0.2);
+}
+
+/* Button */
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ffd700;
+    font-size:16px;
+    cursor:pointer;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink{
+    0%{opacity:1;}
+    50%{opacity:0.6;}
+    100%{opacity:1;}
+}
+
+/* Footer */
+footer{
+    background: rgba(0,0,0,0.7);
+    padding:15px;
+    text-align:center;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>खानन बालू ठेकेदार</h1>
+    <p>नदी किनारे लगी उत्तम गुणवत्ता की बालू</p>
+</header>
+
+<section>
+    <h2>हमारी बालू साइट</h2>
+    <div class="image-box">
+        <!-- यहाँ अपनी नदी किनारे बालू की फोटो डालें -->
+        <img src="https://via.placeholder.com/500x300?text=Nadi+Kinare+Balu+Site" alt="Balu Site">
+    </div>
+</section>
+
+<section>
+    <h2>हमारी सेवाएँ</h2>
+    <div class="features">
+        <div class="card">✔ नदी की शुद्ध बालू</div>
+        <div class="card">✔ ट्रैक्टर / ट्रॉली सप्लाई</div>
+        <div class="card">✔ निर्माण हेतु उत्तम क्वालिटी</div>
+        <div class="card">✔ समय पर डिलीवरी</div>
+    </div>
+</section>
+
+<section>
+    <h2>पता</h2>
+    <p>
+        रामदयाल ग्राम<br>
+        पोस्ट – पंडुवा<br>
+        जिला – प्रयागराज (उत्तर प्रदेश)
+    </p>
+    <br>
+    <button onclick="contact()">Contact Now</button>
+</section>
+
+<footer>
+    <p>© 2025 Khanan Balu Thekedar | Prayagraj</p>
+</footer>
+
+<script>
+function contact(){
+    alert("कृपया कॉल करें या WhatsApp पर संपर्क करें!");
+}
+</script
+<section>
+    <h2>खानन बालू ठेकेदार – संपूर्ण जानकारी</h2>
+    <p style="line-height:1.8; font-size:16px;">
+        हम खानन बालू ठेकेदार, नदी किनारे उपलब्ध उच्च गुणवत्ता की प्राकृतिक बालू
+        की आपूर्ति करते हैं। हमारी बालू निर्माण कार्यों जैसे घर, मकान, दुकान,
+        सड़क, नाली, RCC छत, प्लास्टर एवं अन्य सभी निर्माण कार्यों के लिए
+        अत्यंत उपयुक्त होती है।
+        <br><br>
+        हमारी बालू सीधे नदी किनारे से छनकर लाई जाती है, जिससे इसमें मिट्टी,
+        कचरा या अशुद्धि नहीं होती। हम ग्राहकों की आवश्यकता अनुसार
+        ट्रैक्टर, ट्रॉली एवं अन्य साधनों द्वारा समय पर डिलीवरी प्रदान करते हैं।
+        <br><br>
+        हमारा मुख्य उद्देश्य ग्राहकों को उचित मूल्य पर सही मात्रा और
+        सर्वोत्तम गुणवत्ता की बालू उपलब्ध कराना है।
+        वर्षों के अनुभव के साथ हम भरोसेमंद सेवा देने के लिए जाने जाते हैं।
+        <br><br>
+        <strong>पता:</strong><br>
+        रामदयाल ग्राम,<br>
+        पोस्ट – पंडुवा,<br>
+        जिला – प्रयागराज (उत्तर प्रदेश)
+        <br><br>
+        बालू से संबंधित किसी भी जानकारी, रेट या ऑर्डर के लिए
+        नीचे दिए गए WhatsApp बटन से सीधे संपर्क करें।
+    </p>
+</section>
+<header class="main-header">
+    <h1>खानन बालू ठेकेदार</h1>
+    <p>नदी किनारे उपलब्ध उत्तम गुणवत्ता की बालू</p>
+</header>
+<header class="main-header">
+    <h1>खानन बालू ठेकेदार</h1>
+    <p>नदी किनारे उपलब्ध उत्तम गुणवत्ता की बालू</p>
+
+    <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+Copy code
+<section id="home">
+    <h2>Welcome to Khanan Balu Thekedar</h2>
+    <p style="line-height:1.8;">
+        हम प्रयागराज जिले में नदी किनारे स्थित खानन बालू ठेकेदार हैं।
+        हमारे यहाँ निर्माण कार्यों के लिए सर्वोत्तम गुणवत्ता की बालू
+        उचित दामों पर उपलब्ध कराई जाती है।
+    </p>
+</section>
+<section id="gallery">
+    <h2>Gallery</h2>
+
+    <div class="features">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Balu+Site"
+                 style="width:100%; border-radius:10px;">
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=River+Sand"
+                 style="width:100%; border-radius:10px;">
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Sand+Loading"
+                 style="width:100%; border-radius:10px;">
+        </div>
+    </div>
+
+    <p style="margin-top:15px;">
+        📌 यहाँ आप अपनी **नदी किनारे लगी बालू की असली फोटो** लगा सकते हैं।
+    </p>
+</section>
+<a href="https://wa.me/919876543210"
+   class="whatsapp-small"
+   target="_blank"
+   title="WhatsApp पर संपर्क करें">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+<footer>
+    <p>© 2025 Khanan Balu Thekedar | Prayagraj</p>
+</footer>
